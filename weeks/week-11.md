@@ -12,7 +12,7 @@ permalink: /weeks/week-11/
 (但我不想再被蚊子叮了，用這種方式計時應該不太人道)
 
 ## TRACE｜痕跡
-![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
+![w03-PATH01]({{ '/assets/images/W11.png' |relative_url }})<br>
 我的幸運草時鐘，和組員的時鐘是一組的，都是以自然刻劃成的時鐘，除了鐘面所代表的「幸運時間」，在葉子本身的漸變上，又是另外一個時間的形成。
 
 ## FRICTION｜摩擦
