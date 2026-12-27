@@ -10,7 +10,7 @@ permalink: /weeks/week-15/
 > 實際讓大家摸了一下水泥，我自己摸了水泥，只有粉粉的這種感想。
 
 ## TRACE｜痕跡
-![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
+![w03-PATH01]({{ '/assets/images/W1301.png' |relative_url }})
 努力製造更多水泥塊的照片。
 
 ## FRICTION｜摩擦
