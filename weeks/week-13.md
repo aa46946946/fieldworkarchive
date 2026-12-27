@@ -10,7 +10,7 @@ permalink: /weeks/week-13/
 > 期末進度緩慢，又充滿不確定性。
 
 ## TRACE｜痕跡
-![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
+![w03-PATH01]({{ '/assets/images/W1302.png' |relative_url }})
 試著做了第一批的水泥塊。
 
 ## FRICTION｜摩擦
