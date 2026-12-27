@@ -15,7 +15,10 @@ permalink: /weeks/week-12/
 討論到最後已經不知道在討論什麼了?但真是有趣的故事。
 
 ## FRICTION｜摩擦
-
+![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
+![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
+![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
+![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
 本來是在討論可以吃的可愛蛋糕世界，不知道為什麼到後面變成原子與分子的世界?吃這件事情直接消失殆盡。<br>
 雖然很荒謬，但我還是覺得很有趣，嘗試在短時間內和其他人一起建構世界觀是一件有挑戰的事，大家的意見和專長都不同，感覺之後可以做為激發故事靈感的小遊戲。
 
