@@ -41,6 +41,10 @@ permalink: /weeks/week-16/
 
 ## DOCUMENTATION｜作品紀錄
 
+![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
+![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
+![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
+![w03-PATH01]({{ '/assets/images/W04.jpg' |relative_url }})
 我忘記拍好看的照片了，所以付上網頁的截圖。
 
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
